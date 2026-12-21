@@ -1,7 +1,8 @@
 # 👋 Hi, I'm Edgar Castro
 
 **Senior Full Stack Engineer**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/ecastrov)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/ecastrov)  
+🕹️ **[Play my arcade profile →](https://edgarcastro.github.io/edgarcastro/)**
 
 ---
 
