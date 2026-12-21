@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edgar Castro · Player 1 · Senior Full Stack Engineer</title>
+  <meta name="description" content="Arcade-style portfolio of Edgar Castro, Senior Full Stack Engineer from Colombia. React, Node.js, Python, Go, AWS and AI tooling.">
+  <meta name="theme-color" content="#0b0221">
+  <meta property="og:title" content="Edgar Castro · Player 1">
+  <meta property="og:description" content="Senior Full Stack Engineer. Pick a level, play a round, hire the player.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%B9%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-floor" aria-hidden="true"></div>
+  <div class="crt" id="crt" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <header class="hud">
+    <span class="hud-item">1UP <b>LV 08</b></span>
+    <span class="hud-item hud-title">EDGAR.EXE</span>
+    <span class="hud-item">HI-SCORE <b id="hi">0000</b></span>
+    <button class="btn btn-small" id="crt-toggle" type="button" aria-pressed="true">CRT: ON</button>
+  </header>
+
+  <main>
+    <section class="hero" id="title" aria-labelledby="logo">
+      <p class="insert">&#9733; PLAYER 1 READY &#9733;</p>
+      <h1 class="logo" id="logo"><span>EDGAR</span><span>CASTRO</span></h1>
+      <p class="tagline">SENIOR FULL STACK ENGINEER</p>
+      <a class="btn btn-primary blink" href="#player">PRESS START</a>
+      <p class="hint">8+ YEARS &middot; COLOMBIA &middot; EN / ES</p>
+    </section>
+
+    <section id="player" aria-labelledby="player-h">
+      <h2 id="player-h">PLAYER SELECT</h2>
+      <div class="panel player">
+        <dl class="stats">
+          <div><dt>NAME</dt><dd>EDGAR CASTRO</dd></div>
+          <div><dt>CLASS</dt><dd>SENIOR FULL STACK ENGINEER</dd></div>
+          <div><dt>XP</dt><dd>8+ YEARS IN WEB TECH</dd></div>
+          <div><dt>BASE</dt><dd>COLOMBIA</dd></div>
+          <div><dt>LANGUAGES</dt><dd>ENGLISH / SPANISH</dd></div>
+          <div><dt>GUILD</dt><dd>GLOBANT</dd></div>
+        </dl>
+        <div class="bio">
+          <p>Systems engineer focused on web technologies. I have led teams through planning, development and ongoing product support, keeping best practices and goals in sight.</p>
+          <p><b class="y">CURRENT QUEST:</b> user access administration for a large enterprise platform, built with React microfrontends and serverless Node.js on AWS Lambda.</p>
+          <p><b class="y">SIDE QUESTS:</b> AI agents and automation (LangChain, Gemini, OpenAI Agents SDK), developer tooling in Go, and small products that solve everyday problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="powerups" aria-labelledby="power-h">
+      <h2 id="power-h">POWER-UPS</h2>
+      <div class="panel powerups">
+        <div class="group">
+          <h3>LANGUAGES</h3>
+          <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>Go</li><li>Rust</li><li>C#</li><li>Java</li></ul>
+        </div>
+        <div class="group">
+          <h3>FRONT &amp; BACK</h3>
+          <ul class="chips"><li>React</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>FastAPI</li><li>GraphQL</li><li>Bun</li></ul>
+        </div>
+        <div class="group">
+          <h3>CLOUD &amp; DEVOPS</h3>
+          <ul class="chips"><li>AWS</li><li>Lambda</li><li>Firebase</li><li>Vercel</li><li>Docker</li><li>GitHub Actions</li></ul>
+        </div>
+        <div class="group">
+          <h3>AI &amp; AUTOMATION</h3>
+          <ul class="chips"><li>LangChain</li><li>OpenAI</li><li>Gemini</li><li>Playwright</li></ul>
+        </div>
+        <div class="group">
+          <h3>DATA</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>DynamoDB</li><li>Firestore</li><li>Supabase</li><li>MySQL</li><li>Redis</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="levels" aria-labelledby="levels-h">
+      <h2 id="levels-h">LEVEL SELECT</h2>
+      <p class="sub">Public projects. Pick a level.</p>
+      <ul class="cards">
+        <li class="card">
+          <span class="lvl">LEVEL 01</span>
+          <h3>pay-agent</h3>
+          <p>Opens your payment sites in Chrome and pre-fills reference and amount. You review and finish the payment yourself.</p>
+          <p class="stack">Bun &middot; TypeScript &middot; Playwright</p>
+          <a class="btn" href="https://github.com/edgarcastro/pay-agent" target="_blank" rel="noopener">PLAY &#9654;</a>
+        </li>
+        <li class="card">
+          <span class="lvl">LEVEL 02</span>
+          <h3>dev-tools</h3>
+          <p>Personal toolbox of Claude Code hooks and scripts with an installer TUI, including parallel agents on git worktrees and tmux.</p>
+          <p class="stack">Go &middot; Bubble Tea</p>
+          <a class="btn" href="https://github.com/edgarcastro/dev-tools" target="_blank" rel="noopener">PLAY &#9654;</a>
+        </li>
+        <li class="card">
+          <span class="lvl">LEVEL 03</span>
+          <h3>split-check</h3>
+          <p>Split restaurant checks among friends: receipt OCR, drag-and-drop assignment, proportional tax and tip, PDF export.</p>
+          <p class="stack">React 19 &middot; Firebase &middot; AWS Textract</p>
+          <a class="btn" href="https://split-check-41cb9.web.app/" target="_blank" rel="noopener">DEMO &#9654;</a>
+          <a class="btn btn-ghost" href="https://github.com/edgarcastro/split-check" target="_blank" rel="noopener">CODE</a>
+        </li>
+        <li class="card">
+          <span class="lvl">LEVEL 04</span>
+          <h3>arion-parking</h3>
+          <p>Cars-only parking lot on a game-style top-down map: park by plate, check out with the fee, kiosk mode and admin area.</p>
+          <p class="stack">React &middot; HeroUI &middot; Firebase</p>
+          <a class="btn" href="https://github.com/edgarcastro/arion-parking" target="_blank" rel="noopener">PLAY &#9654;</a>
+        </li>
+        <li class="card">
+          <span class="lvl">LEVEL 05</span>
+          <h3>matrix-eisenhower</h3>
+          <p>Task manager built on the Eisenhower Matrix with drag-and-drop between quadrants and real-time sync.</p>
+          <p class="stack">React 19 &middot; Tailwind &middot; Firebase</p>
+          <a class="btn" href="https://metis-57c1f.web.app/" target="_blank" rel="noopener">DEMO &#9654;</a>
+          <a class="btn btn-ghost" href="https://github.com/edgarcastro/matrix-eisenhower" target="_blank" rel="noopener">CODE</a>
+        </li>
+        <li class="card">
+          <span class="lvl">LEVEL 06</span>
+          <h3>funny-question</h3>
+          <p>Create and share funny questions with interactive answer options.</p>
+          <p class="stack">React 19 &middot; Vite &middot; Material UI</p>
+          <a class="btn" href="https://github.com/edgarcastro/funny-question" target="_blank" rel="noopener">PLAY &#9654;</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="arcade" aria-labelledby="arcade-h">
+      <h2 id="arcade-h">BONUS ROUND</h2>
+      <p class="sub">Collect the coins. Arrow keys or WASD, or swipe on mobile.</p>
+      <div class="panel cabinet">
+        <div class="scoreboard"><span>SCORE <b id="score">0000</b></span><span>BEST <b id="best">0000</b></span></div>
+        <canvas id="game" width="320" height="320" aria-label="Snake mini game"></canvas>
+        <div class="dpad" aria-hidden="true">
+          <button type="button" data-dir="up">&#9650;</button>
+          <button type="button" data-dir="left">&#9664;</button>
+          <button type="button" data-dir="down">&#9660;</button>
+          <button type="button" data-dir="right">&#9654;</button>
+        </div>
+        <button class="btn btn-primary" id="coin" type="button">INSERT COIN</button>
+      </div>
+    </section>
+
+    <section id="continue" class="hero" aria-labelledby="continue-h">
+      <h2 id="continue-h">CONTINUE?</h2>
+      <div class="countdown" id="countdown" aria-hidden="true">9</div>
+      <p class="sub">Let's build something together.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/ecastrov" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="btn" href="https://github.com/edgarcastro" target="_blank" rel="noopener">GITHUB</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> EDGAR CASTRO &middot; ALL RIGHTS RESERVED</p>
+    <p class="hint">PSST: THE OLD CHEAT CODE STILL WORKS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
