@@ -54,4 +54,17 @@ I am enthusiastic and responsible, valuing tolerance, respect, and honesty in th
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [pay-agent](https://github.com/edgarcastro/pay-agent) | An agent that speeds up recurring payments: it opens your payment sites in Chrome and pre-fills the values you always type (reference, amount), then leaves the browser open so you review and finish the payment yourself. It never enters card or bank details. | Bun, TypeScript, Playwright |
+| [dev-tools](https://github.com/edgarcastro/dev-tools) | Personal toolbox of scripts, Claude Code hooks and skills with an installer TUI. Includes a hook that blocks reading `.env*` files and a runner for parallel Claude Code agents using git worktrees and tmux. | Go, Bubble Tea |
+| [split-check](https://github.com/edgarcastro/split-check) ([live demo](https://split-check-41cb9.web.app/)) | Web app for splitting restaurant checks among several people: receipt OCR, drag-and-drop item assignment, shared items, proportional tax and tip, PDF export, dark mode and English/Spanish support. | React 19, TypeScript, Tailwind CSS, Firebase Functions, AWS Textract |
+| [arion-parking](https://github.com/edgarcastro/arion-parking) | Responsive web app for a cars-only parking lot. Park a car by license plate on a game-style top-down lot, check it out with a click to see duration and fee, plus a touch-first kiosk mode and an admin area for spots, rates and history. | React, Vite, HeroUI, Firebase |
+| [matrix-eisenhower](https://github.com/edgarcastro/matrix-eisenhower) ([live demo](https://metis-57c1f.web.app/)) | Task manager built around the Eisenhower Matrix, with drag-and-drop between the four urgency/importance quadrants and real-time sync. | React 19, TypeScript, Tailwind CSS, Firebase |
+| [funny-question](https://github.com/edgarcastro/funny-question) | Web app to create and share funny questions with interactive answer options. | React 19, TypeScript, Vite, Material UI |
+
+---
+
 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ecastrov) or reach out for collaboration and new opportunities!
