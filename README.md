@@ -9,12 +9,24 @@ I am a systems engineer with over 8 years of experience in software development,
 
 I am enthusiastic and responsible, valuing tolerance, respect, and honesty in the workplace. Always eager to take on new challenges and learn from every experience.
 
+- 🏢 Software Engineer at [Globant](https://www.globant.com), working on user access administration for a large enterprise platform: React microfrontends and serverless Node.js backends on AWS Lambda
+- 📍 Based in Colombia 🇨🇴
+- 🗣️ I work in English and Spanish
+
+## 🔭 What I'm Up To
+
+- 🤖 Building with AI: LLM agents and automation with LangChain, Gemini and the OpenAI Agents SDK, plus developer workflows around Claude Code
+- 🧰 Shipping small, practical products on the side: expense and payment tracking, grocery lists, parking and bill-splitting apps
+- ⚙️ Tooling and backend work in Go and Rust
+
 ## 💻 Skills
 
 **Programming Languages:**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)  
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)  
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)  
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)  
 ![C#](https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white)  
 ![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)  
 
@@ -25,10 +37,23 @@ I am enthusiastic and responsible, valuing tolerance, respect, and honesty in th
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)  
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)  
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)  
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)  
+![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)  
 
 **Cloud & DevOps:**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)  
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?logo=awslambda&logoColor=white)  
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)  
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)  
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)  
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)  
+
+**AI & Automation:**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)  
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)  
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)  
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)  
 
 **Databases:**  
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white)  
@@ -38,6 +63,8 @@ I am enthusiastic and responsible, valuing tolerance, respect, and honesty in th
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)  
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)  
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?logo=amazon-dynamodb&logoColor=white)  
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?logo=firebase&logoColor=black)  
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)  
 
 **Version Control:**  
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)  
